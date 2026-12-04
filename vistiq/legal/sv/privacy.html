@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritetspolicy — Vistiq</title>
+<style>:root{color-scheme:light dark}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1d1d1f;background:#fff;line-height:1.6;margin:0;padding:20px 18px 48px;-webkit-text-size-adjust:100%}.container{max-width:760px;margin:0 auto}h1{font-size:1.6rem;margin:0 0 8px}h2{font-size:1.2rem;margin:32px 0 8px}h3{font-size:1.05rem;margin:22px 0 6px}li{margin-bottom:6px}a{color:#0a66c2;word-break:break-word}.last-updated{opacity:.7;font-size:.9rem;margin:0 0 24px}table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid #c8c8cc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f2f2f7}@media(prefers-color-scheme:dark){body{background:#111;color:#f2f2f2}a{color:#6cb6ff}th{background:#222}th,td{border-color:#444}}</style>
+</head>
+<body>
+<div class="container">
+<h1>Integritetspolicy</h1>
+<p class="last-updated">Last updated: 2026-12-04</p>
+<p>Vistiq (”appen”) är en kameraapp som byter bakgrund och stil direkt i sökaren. Appen tillhandahålls av NTVTech (”vi”, ”oss”, ”vår”). Den här policyn förklarar vad appen gör och inte gör med dina uppgifter. Om en översättning skiljer sig från den engelska versionen är det den engelska versionen som gäller.</p>
+<h2>Kort sagt</h2>
+<ul>
+<li>Dina bilder, videor, masker och redigeringar behandlas <strong>bara på din enhet</strong>. Vi laddar aldrig upp dem till någon server och vi ser dem aldrig.</li>
+<li>Det finns <strong>inget konto</strong> och ingen inloggning.</li>
+<li>Appen använder ett fåtal tjänster från tredje part för kraschrapporter, anonym användningsstatistik, köp, annonser och notiser. De listas nedan tillsammans med reglagen som stänger av dem.</li>
+<li>Annonserna är aldrig personanpassade, och appen spårar dig inte i andra företags appar och webbplatser.</li>
+</ul>
+<h2>1. Innehåll som stannar på din enhet</h2>
+<ul>
+<li><strong>Kamera och mikrofon.</strong> Kamerabilden behandlas på enheten i realtid. Mikrofonen används bara när du spelar in video med ljud. Inget strömmas eller skickas någonstans.</li>
+<li><strong>Bilder och videor som du tar eller importerar.</strong> All AI-behandling (bakgrundsbyte, bakgrundsoskärpa, stilar, konturer, utklipp, mallar och dekaler) sker på enheten. Appen sparar dina projekt (original, mask och inställningar) i sin privata lagring på enheten.</li>
+<li><strong>Bildbiblioteket.</strong> Appen ber om åtkomst <strong>endast för att lägga till</strong> så att den kan spara dina färdiga bilder och videor. Den kan inte läsa ditt befintliga bibliotek. När du importerar en bild ger systemets bildväljare appen bara de objekt du väljer.</li>
+<li><strong>Egna dekaler och bakgrunder</strong> som du importerar lagras bara på din enhet och laddas aldrig upp.</li>
+<li><strong>Inställningar och Pro-status.</strong> Några inställningar och din Vistiq Pro-status (så att appen fungerar offline) sparas på enheten. Pro-statusen sparas i iOS nyckelring.</li>
+<li><strong>Skydd av lagrade data.</strong> Projekt och importerade objekt lagras med iOS dataskydd, så de kan inte läsas medan enheten är låst. Du kan radera vilket projekt som helst i appen, vilket tar bort dess filer från enheten. Om du raderar appen tas dess lokala data bort.</li>
+</ul>
+<p>Vi samlar inte in din exakta plats, dina kontakter eller innehållet i dina bilder och videor. Vi använder inte ansiktsigenkänning för att identifiera personer, och appen byter inte ansikten.</p>
+<h2>2. Uppgifter som tjänsteleverantörer samlar in</h2>
+<p>Vi har ingen server som tar emot dina uppgifter. De programutvecklingskit (SDK:er) som anges nedan körs i appen och skickar de beskrivna uppgifterna till sina leverantörer. Varje leverantör hanterar uppgifterna enligt sin egen integritetspolicy.</p>
+<table><thead><tr><th>Syfte</th><th>Leverantör</th><th>Uppgifter</th><th>När och hur du stänger av</th></tr></thead><tbody>
+<tr><td>Användningsstatistik</td><td>Firebase Analytics (Google)</td><td>Händelser som öppnade skärmar, använda funktioner och slutförda exporter; köp- och provperiodshändelser (produkt, pris, valuta); enhetsmodell och enhetsklass, iOS- och appversion, appens språk; land eller region utifrån IP-adressen; ett app-instans-ID. Inga bilder, videor, masker, filnamn eller text du skriver.</td><td>På som standard. Stäng av ”Dela anonym användningsdata” i appens inställningar. Google Signals är avstängt. Uppgifterna sparas i 14 månader.</td></tr>
+<tr><td>Kraschrapporter</td><td>Firebase Crashlytics (Google)</td><td>Kraschspår, enhetsmodell, iOS- och appversion, ett Firebase-installations-ID</td><td>På som standard. Stäng av ”Dela kraschrapporter” i appens inställningar.</td></tr>
+<tr><td>Konfiguration</td><td>Firebase Remote Config (Google)</td><td>Ett Firebase-installations-ID och grundläggande uppgifter om enhet och app som behövs för att hämta värden</td><td>Används bara för att uppdatera webbadresserna till den här integritetspolicyn, användarvillkoren och supportsidan. Slår aldrig på eller av funktioner.</td></tr>
+<tr><td>Notiser</td><td>Firebase Cloud Messaging (Google) och Apples tjänst för pushnotiser</td><td>Ett Firebase-installations-ID, den enhetstoken som Apple utfärdar för notiser, och ämnen (se avsnitt 4)</td><td>Bara när notiser är tillåtna för Vistiq. Stäng av i Inställningar &gt; Notiser &gt; Vistiq.</td></tr>
+<tr><td>Köp</td><td>Apple (App Store) och Qonversion</td><td>Ett anonymt användar-ID som skapas av Qonversions SDK; dina köp och din prenumerationsstatus; uppgifter om enhet och app som modell, iOS-version, språk och land; Apple Ads-attribuering (om appen installerades via en Apple Search Ads-kampanj); och, om användningsstatistik är på, Firebase app-instans-ID så att köphändelser syns i vår statistik</td><td>Behövs för att låsa upp och återställa Vistiq Pro. Apple hanterar betalningen; vi ser aldrig dina betalningsuppgifter.</td></tr>
+<tr><td>Annonser (bara gratisplanen)</td><td>Google AdMob och Google User Messaging Platform</td><td>Se avsnitt 3</td><td>Används inte om du har Vistiq Pro.</td></tr>
+</tbody></table>
+<p>Vi säljer inte dina personuppgifter, och vi använder inte dina bilder, videor eller annat innehåll för annonser eller för att träna AI-modeller.</p>
+<h2>3. Annonser</h2>
+<ul>
+<li><strong>Bara belöningsannonser.</strong> Gratisplanen visar en annons bara när du själv väljer att titta på en, till exempel för att ta bort vattenstämpeln från en export. Det finns inga annonser i sökaren, under inspelning eller i introduktionen.</li>
+<li><strong>Aldrig personanpassade.</strong> Appen ber Google om icke-personanpassade annonser i alla länder, även om du godkänner personanpassade annonser i samtyckesmeddelandet. Annonserna väljs utifrån sammanhang, till exempel appen och din ungefärliga plats, inte utifrån en profil av dig.</li>
+<li><strong>Ingen spårningsbehörighet.</strong> Appen ber aldrig om tillåtelse att spåra dig i andra företags appar och webbplatser, och den använder aldrig enhetens annonsidentifierare (IDFA).</li>
+<li><strong>Vad annons-SDK:n ändå kan samla in.</strong> Även för icke-personanpassade annonser kan Googles SDK samla in de uppgifter som Google anger i sin integritetsbeskrivning för SDK:n: enhetsidentifierare, ungefärlig plats utifrån IP-adressen, annonsdata (vilka annonser som visades och trycktes på), produktinteraktion samt prestanda-, krasch- och diagnostikdata. Google använder dem för att leverera och mäta annonser, begränsa hur ofta en annons visas och förhindra bedrägeri och missbruk. Samtyckesverktyget (User Messaging Platform) använder ungefärlig plats, produktinteraktion och prestandadata för att visa rätt meddelande.</li>
+<li><strong>Samtycke i EES, Storbritannien och Schweiz.</strong> Innan någon annons begärs ber Googles samtyckesmeddelande dig att göra ett val. Om du tackar nej kan du ändå få se begränsade annonser som inte använder lokal lagring på enheten. Du kan när som helst ändra ditt val i appens inställningar &gt; ”Integritetsval för annonser” (visas där det krävs).</li>
+<li><strong>Vistiq Pro.</strong> Om du har Vistiq Pro startar appen inte annons-SDK:n.</li>
+</ul>
+<h2>4. Notiser</h2>
+<ul>
+<li>Appen ber aldrig om tillåtelse för notiser när den öppnas eller under introduktionen. Efter din första export kan den slå på <strong>tyst leverans</strong>: notiser visas bara i notiscentret, utan ljud eller banners. I iOS kan du behålla dem eller stänga av dem. Appen ber om fullständiga notiser senare, eller när du trycker på ”Påminn mig innan provperioden slutar” efter att ha startat en gratis provperiod.</li>
+<li>Påminnelsen om provperioden skapas på din enhet och använder inte vår notistjänst.</li>
+<li>När notiser är tillåtna registrerar sig appen hos Apple och Firebase Cloud Messaging med ett Firebase-installations-ID och den enhetstoken som Apple utfärdar. Den prenumererar på följande ämnen, som inte innehåller några personuppgifter: alla användare; appens språk; de iOS-versioner som din enhet stöder; gratis eller Pro; och ”marketing” <strong>bara</strong> om du slår på ”Nyheter och erbjudanden” i appens inställningar (av som standard).</li>
+<li>Vissa notiser innehåller en bild. Enheten hämtar den från den server som anges i notisen, så den servern ser din IP-adress, precis som vid alla webbförfrågningar.</li>
+<li>Om användningsstatistik är på registrerar appen när en notis öppnas, för att se hur många som har nytta av notiserna.</li>
+<li>Vill du stoppa notiser stänger du av ”Nyheter och erbjudanden” i appens inställningar eller stänger av notiser i Inställningar &gt; Notiser &gt; Vistiq. När notiser är avstängda lämnar appen alla ämnen.</li>
+</ul>
+<h2>5. Rättslig grund (EES, Storbritannien, Schweiz)</h2>
+<p>Där dataskyddslagstiftning som GDPR gäller stöder vi oss på: ditt samtycke, som du ger i Googles samtyckesmeddelande, till att information lagras på och läses från din enhet för annonser; fullgörande av avtal för köp och Vistiq Pro; din tillåtelse i iOS för notiser; och vårt berättigade intresse av att hålla appen stabil och förstå hur den används, genom användningsstatistik och kraschrapporter. Du kan när som helst invända mot den användningen med reglagen i appens inställningar.</p>
+<h2>6. Lagringstid</h2>
+<ul>
+<li>Innehåll på din enhet finns kvar tills du raderar det.</li>
+<li>Data i Firebase Analytics: 14 månader. Kraschrapporter: cirka 90 dagar, enligt Firebase standardvillkor.</li>
+<li>Registrering för notiser: tills du stänger av notiser eller raderar appen, och därefter under den tid som Firebase bestämmer.</li>
+<li>Uppgifter om köp och prenumerationer: sparas av Apple och Qonversion så länge det behövs för att tillhandahålla Vistiq Pro och uppfylla rättsliga skyldigheter.</li>
+<li>Annonsdata: sparas av Google enligt Googles egna regler.</li>
+</ul>
+<h2>7. Dina rättigheter</h2>
+<p>Beroende på var du bor (till exempel enligt GDPR, UK GDPR, CCPA/CPRA och liknande lagar) kan du ha rätt att få tillgång till, rätta, radera eller flytta uppgifter om dig, att invända mot eller begränsa behandling, att återkalla samtycke och att klaga hos din dataskyddsmyndighet. Vi kan inte identifiera dig utifrån ditt innehåll eftersom vi aldrig tar emot det, och eftersom det inte finns något konto har vi inget namn eller någon e-postadress kopplad till appen. Om du vill göra en begäran om användningsstatistik eller köpuppgifter mejlar du oss på adressen nedan; om vi behöver en identifierare från din enhet för att hitta uppgifterna berättar vi hur du hittar den. Du kan också när som helst stoppa fortsatt insamling med reglagen i appens inställningar.</p>
+<h2>8. Barn</h2>
+<p>Appen riktar sig inte till barn under 13 år, och vi samlar inte medvetet in personuppgifter från dem. Där lokal lag anger en högre ålder för digitalt samtycke är appen inte avsedd för personer under den åldern utan föräldrars medverkan. Om du tror att ett barn har lämnat uppgifter kan du kontakta oss så hjälper vi till att ta bort dem.</p>
+<h2>9. Överföringar till andra länder</h2>
+<p>Google, Qonversion och Apple kan behandla uppgifter i andra länder än ditt, bland annat i USA, med egna skyddsåtgärder (till exempel standardavtalsklausuler).</p>
+<h2>10. Säkerhet</h2>
+<p>Projekt på din enhet skyddas med iOS dataskydd, och all nätverkstrafik går via HTTPS. Vi kan begränsa vissa funktioner på enheter som verkar ha manipulerats, men det exponerar aldrig ditt innehåll.</p>
+<h2>11. Områden</h2>
+<p>Appen erbjuds inte i Fastlandskina.</p>
+<h2>12. Ändringar</h2>
+<p>Om vi ändrar den här policyn uppdaterar vi datumet ovan. Vid väsentliga ändringar berättar vi det också i appen innan de börjar gälla.</p>
+<h2>13. Kontakt</h2>
+<p>Personuppgiftsansvarig: NTVTech E-post: <a href="mailto:contact@ntvtech.com">contact@ntvtech.com</a></p>
+</div>
+</body>
+</html>

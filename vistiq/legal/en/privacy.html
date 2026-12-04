@@ -9,61 +9,77 @@
 <body>
 <div class="container">
 <h1>Privacy Policy</h1>
-<p class="last-updated">Last updated: 2026-11-28</p>
+<p class="last-updated">Last updated: 2026-12-04</p>
 <p>Vistiq ("the App") is a camera app that changes your background and style live in the viewfinder. The App is provided by NTVTech ("we", "us", "our"). This policy explains what the App does and does not do with your data. The English version is the authoritative version if a translation differs.</p>
 <h2>The short version</h2>
 <ul>
 <li>Your photos, videos, masks and edits are processed <strong>only on your device</strong>. We never upload them to any server, and we never see them.</li>
 <li>There is <strong>no account</strong> and no sign-in.</li>
-<li>The App uses a small number of third-party services for crash reports, anonymous usage statistics, purchases, advertising and optional notifications. They are listed below.</li>
+<li>The App uses a small number of third-party services for crash reports, anonymous usage statistics, purchases, advertising and notifications. They are listed below, together with the switches that turn them off.</li>
+<li>Ads are never personalised, and the App does not track you across other companies' apps and websites.</li>
 </ul>
 <h2>1. Content that stays on your device</h2>
 <ul>
 <li><strong>Camera and microphone.</strong> The camera preview is processed on your device in real time. The microphone is used only when you record a video with sound. Nothing is streamed or sent anywhere.</li>
-<li><strong>Photos and videos you capture or import.</strong> AI processing (background replacement, style, outline, cutout, stickers and templates) runs on the device. The App keeps your projects (original, mask and settings) in its private storage on your device.</li>
+<li><strong>Photos and videos you capture or import.</strong> All AI processing (background replacement, background blur, styles, outlines, cutouts, templates and stickers) runs on the device. The App keeps your projects (original, mask and settings) in its private storage on your device.</li>
 <li><strong>Photos library.</strong> The App asks for <strong>add-only</strong> access to save your finished photos and videos. It cannot read your existing library. When you import a picture, the system photo picker gives the App only the items you choose.</li>
-<li><strong>Your own stickers and backgrounds</strong> that you import are stored locally and are never uploaded.</li>
-<li><strong>Storage protection.</strong> Projects are stored with iOS Data Protection. You can delete any project in the App, which removes its files from your device. Deleting the App removes all of its local data.</li>
+<li><strong>Your own stickers and backgrounds</strong> that you import are stored only on your device and are never uploaded.</li>
+<li><strong>Settings and Pro status.</strong> A few preferences, and your Vistiq Pro status (so the App works offline), are stored on your device. Pro status is kept in the iOS Keychain.</li>
+<li><strong>Storage protection.</strong> Projects and imported items are stored with iOS Data Protection, so they cannot be read while your device is locked. You can delete any project in the App, which removes its files from your device. Deleting the App removes its local data.</li>
 </ul>
-<p>We do not collect your location, contacts, or the content of your photos and videos. We do not use face recognition to identify people, and the App does not swap faces.</p>
+<p>We do not collect your precise location, contacts, or the content of your photos and videos. We do not use face recognition to identify people, and the App does not swap faces.</p>
 <h2>2. Data collected by service providers</h2>
-<p>The App does not need a server of ours, but the SDKs below run inside the App and may process the data described. Each provider acts under its own privacy policy.</p>
-<table><thead><tr><th>Purpose</th><th>Provider</th><th>Data</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Crash reports</td><td>Firebase Crashlytics (Google)</td><td>Crash traces, device model, OS version, app version, installation ID</td><td>On by default. Turn off in Settings.</td></tr>
-<tr><td>Usage statistics</td><td>Firebase Analytics (Google)</td><td>Anonymous events such as screens opened and features used, device class, OS and app version, installation ID. No photos, videos, masks, file names or location.</td><td>On by default. Turn off with "Share anonymous usage data" in Settings. Google signals is disabled. Retention is set to 14 months.</td></tr>
-<tr><td>Configuration</td><td>Firebase Remote Config (Google)</td><td>Installation ID and basic device information needed to fetch values</td><td>The App uses it only to update the addresses of its Privacy Policy, Terms and Support pages. It never enables or disables features.</td></tr>
-<tr><td>Notifications</td><td>Firebase Cloud Messaging and Apple Push Notification service</td><td>Push token; topics such as language, plan type (free or Pro) and minimum OS</td><td>Only if you allow notifications. Marketing messages are sent only if you opt in.</td></tr>
-<tr><td>Purchases</td><td>Apple StoreKit and Qonversion</td><td>Anonymous user ID generated by the SDK, purchase and subscription status, Apple Ads attribution data</td><td>Used to unlock Vistiq Pro and restore purchases. We never see your payment details.</td></tr>
-<tr><td>Advertising (Free plan only)</td><td>Google AdMob and Google User Messaging Platform</td><td>IP address and approximate location derived from it, device and ad interaction data</td><td>Rewarded ads only, shown when you choose to watch one. No ads for Pro users, and none in the viewfinder, while recording, or in onboarding.</td></tr>
+<p>We do not run a server that receives your data. The software development kits (SDKs) below run inside the App and send the data described to their providers. Each provider handles that data under its own privacy policy.</p>
+<table><thead><tr><th>Purpose</th><th>Provider</th><th>Data</th><th>When and how to turn it off</th></tr></thead><tbody>
+<tr><td>Usage statistics</td><td>Firebase Analytics (Google)</td><td>Events such as screens opened, features used and exports completed; purchase and free trial events (product, price, currency); device model and class, iOS and app version, app language; country or region derived from the IP address; an app instance ID. No photos, videos, masks, file names or text you type.</td><td>On by default. Turn off "Share Anonymous Usage Data" in the App's Settings. Google signals is turned off. Data is kept for 14 months.</td></tr>
+<tr><td>Crash reports</td><td>Firebase Crashlytics (Google)</td><td>Crash traces, device model, iOS and app version, a Firebase installation ID</td><td>On by default. Turn off "Share Crash Reports" in the App's Settings.</td></tr>
+<tr><td>Configuration</td><td>Firebase Remote Config (Google)</td><td>A Firebase installation ID and basic device and app information needed to fetch values</td><td>Used only to update the web addresses of this Privacy Policy, the Terms of Use and the Support page. It never turns features on or off.</td></tr>
+<tr><td>Notifications</td><td>Firebase Cloud Messaging (Google) and Apple Push Notification service</td><td>A Firebase installation ID, the device token Apple issues for notifications, and topics (see section 4)</td><td>Only once notifications are allowed for Vistiq. Turn off in iOS Settings &gt; Notifications &gt; Vistiq.</td></tr>
+<tr><td>Purchases</td><td>Apple (App Store) and Qonversion</td><td>An anonymous user ID generated by the Qonversion SDK; your purchases and subscription status; device and app information such as model, iOS version, language and country; Apple Ads attribution (whether the App was installed from an Apple Search Ads campaign); and, if usage statistics are on, the Firebase app instance ID so purchase events appear in our statistics</td><td>Needed to unlock and restore Vistiq Pro. Apple handles payment; we never see your payment details.</td></tr>
+<tr><td>Advertising (Free plan only)</td><td>Google AdMob and Google User Messaging Platform</td><td>See section 3</td><td>Not used if you have Vistiq Pro.</td></tr>
 </tbody></table>
-<p>We do not sell your personal information and we do not use your content for advertising or to train AI models.</p>
-<h2>3. Advertising choices</h2>
+<p>We do not sell your personal information, and we do not use your photos, videos or other content for advertising or to train AI models.</p>
+<h2>3. Advertising</h2>
 <ul>
-<li><strong>Consent (EEA, United Kingdom, Switzerland and where required).</strong> Before ads are loaded, a Google consent message (UMP) asks for your choice. You can change it later in Settings.</li>
-<li><strong>No tracking.</strong> The App does not ask for permission to track you across other companies' apps and websites, and it does not access your device's Advertising ID (IDFA).</li>
-<li><strong>US state privacy laws.</strong> Where a US state privacy law applies, the consent message lets you opt out of targeted advertising. We do not sell personal information.</li>
+<li><strong>Rewarded ads only.</strong> The Free plan shows an ad only when you choose to watch one, for example to remove the watermark from one export. There are no ads in the viewfinder, while recording, or during onboarding.</li>
+<li><strong>Never personalised.</strong> The App asks Google for non-personalised ads in every country, even if you agree to personalised ads in the consent message. Ads are chosen from context, such as the app and your general location, not from a profile of you.</li>
+<li><strong>No tracking permission.</strong> The App never asks for permission to track you across other companies' apps and websites, and it never accesses your device's Advertising Identifier (IDFA).</li>
+<li><strong>What the ad SDK may still collect.</strong> Even for non-personalised ads, Google's SDK may collect the data that Google lists in its privacy disclosure for the SDK: device identifiers, approximate location derived from the IP address, advertising data (which ads were shown and tapped), product interaction, and performance, crash and diagnostic data. Google uses it to deliver and measure ads, limit how often an ad is shown, and prevent fraud and abuse. The consent tool (User Messaging Platform) uses approximate location, product interaction and performance data to show the right message.</li>
+<li><strong>Consent in the EEA, United Kingdom and Switzerland.</strong> Before any ad is requested, Google's consent message asks for your choice. If you decline, you may still be shown limited ads that do not use local storage on your device. You can change your choice at any time in the App's Settings &gt; Ad Privacy Choices (shown where this is required).</li>
+<li><strong>Vistiq Pro.</strong> If you have Vistiq Pro, the App does not start the advertising SDK.</li>
 </ul>
-<h2>4. Legal bases (EEA, UK)</h2>
-<p>Where GDPR applies, we rely on: your consent for personalised advertising and device access by ad SDKs; performance of a contract for purchases and entitlements; and our legitimate interest in keeping the App stable and understanding anonymous usage, which you can object to at any time using the switches in Settings.</p>
-<h2>5. Retention</h2>
+<h2>4. Notifications</h2>
+<ul>
+<li>The App never asks for notification permission when it opens or during onboarding. After your first export it may turn on <strong>quiet delivery</strong>: notifications appear only in Notification Center, without sound or banners. iOS lets you keep or turn them off. The App asks for full notifications later, or when you tap "Remind Me Before the Trial Ends" after starting a free trial.</li>
+<li>The free trial reminder is created on your device and does not use our notification service.</li>
+<li>Once notifications are allowed, the App registers with Apple and Firebase Cloud Messaging using a Firebase installation ID and the device token Apple issues. It subscribes to these topics, which contain no personal details: all users; the App's language; the iOS versions your device supports; Free or Pro; and "marketing" <strong>only</strong> if you turn on "News &amp; Offers" in the App's Settings (off by default).</li>
+<li>Some notifications include an image. Your device downloads it from the server named in the notification, so that server sees your IP address, as with any web request.</li>
+<li>If usage statistics are on, the App records when a notification is opened, to count how many people find notifications useful.</li>
+<li>To stop notifications, turn off "News &amp; Offers" in the App's Settings or turn off notifications in iOS Settings &gt; Notifications &gt; Vistiq. When notifications are turned off, the App leaves all topics.</li>
+</ul>
+<h2>5. Legal bases (EEA, UK, Switzerland)</h2>
+<p>Where data protection law such as the GDPR applies, we rely on: your consent, given in Google's consent message, for storing and reading information on your device for advertising; performance of a contract for purchases and Vistiq Pro; your permission in iOS for notifications; and our legitimate interest in keeping the App stable and understanding how it is used, through usage statistics and crash reports. You can object to that use at any time with the switches in the App's Settings.</p>
+<h2>6. Retention</h2>
 <ul>
 <li>Content on your device stays until you delete it.</li>
-<li>Firebase Analytics data: 14 months. Crash reports: kept by Firebase for a limited period under its standard terms.</li>
-<li>Purchase and subscription records: kept by Apple and Qonversion as long as needed for your entitlement and legal obligations.</li>
+<li>Firebase Analytics data: 14 months. Crash reports: about 90 days, under Firebase's standard terms.</li>
+<li>Notification registration: until you turn notifications off or delete the App, and then for the period set by Firebase.</li>
+<li>Purchase and subscription records: kept by Apple and Qonversion for as long as needed to provide Vistiq Pro and to meet legal obligations.</li>
+<li>Advertising data: kept by Google under its own policies.</li>
 </ul>
-<h2>6. Your rights</h2>
-<p>Depending on where you live (for example under GDPR, UK GDPR, CCPA/CPRA and similar laws) you may have the right to access, correct, delete or export data about you, to object to or restrict processing, to withdraw consent, and to complain to your data protection authority. We cannot identify you from your content because we never receive it. To make a request about analytics or purchase data, open Settings in the App, copy your anonymous ID, and email us at the address below with that ID. Use "Reset analytics data" in Settings to start a fresh anonymous identity.</p>
-<h2>7. Children</h2>
+<h2>7. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, the UK GDPR, the CCPA/CPRA and similar laws) you may have the right to access, correct, delete or export data about you, to object to or restrict processing, to withdraw consent, and to complain to your data protection authority. We cannot identify you from your content because we never receive it, and because there is no account, we hold no name or email address linked to the App. To make a request about usage statistics or purchase data, email us at the address below; if we need an identifier from your device to find the data, we will tell you how to find it. You can also stop future collection at any time with the switches in the App's Settings.</p>
+<h2>8. Children</h2>
 <p>The App is not directed to children under 13, and we do not knowingly collect personal information from them. Where local law sets a higher age of digital consent, the App is not intended for people below that age without parental involvement. If you believe a child has provided data, contact us and we will help remove it.</p>
-<h2>8. International transfers</h2>
+<h2>9. International transfers</h2>
 <p>Google, Qonversion and Apple may process data in countries other than yours, including the United States, under their own safeguards (such as Standard Contractual Clauses).</p>
-<h2>9. Security</h2>
-<p>On-device projects use iOS Data Protection. Network traffic uses HTTPS. We may reduce features on devices that appear tampered with, but this never exposes your content.</p>
-<h2>10. Territories</h2>
+<h2>10. Security</h2>
+<p>Projects on your device use iOS Data Protection, and all network traffic uses HTTPS. We may limit some features on devices that appear to have been tampered with, but this never exposes your content.</p>
+<h2>11. Territories</h2>
 <p>The App is not offered in mainland China.</p>
-<h2>11. Changes</h2>
-<p>If we change this policy we will update the date above, and for material changes we will tell you in the App before they apply.</p>
-<h2>12. Contact</h2>
+<h2>12. Changes</h2>
+<p>If we change this policy we will update the date above. For material changes we will also tell you in the App before they apply.</p>
+<h2>13. Contact</h2>
 <p>Controller: NTVTech<br>Email: <a href="mailto:contact@ntvtech.com">contact@ntvtech.com</a></p>
 </div>
 </body>

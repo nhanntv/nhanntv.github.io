@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasar Privasi — Vistiq</title>
+<style>:root{color-scheme:light dark}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1d1d1f;background:#fff;line-height:1.6;margin:0;padding:20px 18px 48px;-webkit-text-size-adjust:100%}.container{max-width:760px;margin:0 auto}h1{font-size:1.6rem;margin:0 0 8px}h2{font-size:1.2rem;margin:32px 0 8px}h3{font-size:1.05rem;margin:22px 0 6px}li{margin-bottom:6px}a{color:#0a66c2;word-break:break-word}.last-updated{opacity:.7;font-size:.9rem;margin:0 0 24px}table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid #c8c8cc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f2f2f7}@media(prefers-color-scheme:dark){body{background:#111;color:#f2f2f2}a{color:#6cb6ff}th{background:#222}th,td{border-color:#444}}</style>
+</head>
+<body>
+<div class="container">
+<h1>Dasar Privasi</h1>
+<p class="last-updated">Last updated: 2026-12-04</p>
+<p>Vistiq ("Aplikasi") ialah aplikasi kamera yang menukar latar dan gaya foto anda secara langsung dalam pemidang. Aplikasi ini disediakan oleh NTVTech ("kami"). Dasar ini menerangkan perkara yang dilakukan dan tidak dilakukan oleh Aplikasi terhadap data anda. Jika terdapat perbezaan antara terjemahan dengan versi bahasa Inggeris, versi bahasa Inggeris akan diguna pakai.</p>
+<h2>Ringkasan</h2>
+<ul>
+<li>Foto, video, mask dan suntingan anda diproses <strong>hanya pada peranti anda</strong>. Kami tidak pernah memuat naiknya ke mana-mana pelayan, dan kami tidak pernah melihatnya.</li>
+<li><strong>Tiada akaun</strong> dan tiada log masuk.</li>
+<li>Aplikasi menggunakan sebilangan kecil perkhidmatan pihak ketiga untuk laporan ranap, statistik penggunaan tanpa nama, pembelian, iklan dan pemberitahuan. Semuanya disenaraikan di bawah, bersama suis untuk mematikannya.</li>
+<li>Iklan tidak pernah diperibadikan, dan Aplikasi tidak menjejak anda merentas aplikasi dan laman web syarikat lain.</li>
+</ul>
+<h2>1. Kandungan yang kekal pada peranti anda</h2>
+<ul>
+<li><strong>Kamera dan mikrofon.</strong> Pratonton kamera diproses pada peranti anda dalam masa nyata. Mikrofon hanya digunakan apabila anda merakam video dengan bunyi. Tiada apa-apa yang distrim atau dihantar ke mana-mana.</li>
+<li><strong>Foto dan video yang anda rakam atau import.</strong> Semua pemprosesan AI (penggantian latar, latar kabur, gaya, garis luar, potongan subjek, templat dan pelekat) berjalan pada peranti. Aplikasi menyimpan projek anda (asal, mask dan tetapan) dalam storan peribadinya pada peranti anda.</li>
+<li><strong>Pustaka Foto.</strong> Aplikasi meminta akses <strong>tambah sahaja</strong> untuk menyimpan foto dan video yang siap. Aplikasi tidak boleh membaca pustaka sedia ada anda. Apabila anda mengimport gambar, pemilih foto sistem hanya memberikan item yang anda pilih kepada Aplikasi.</li>
+<li><strong>Pelekat dan latar anda sendiri</strong> yang diimport hanya disimpan pada peranti anda dan tidak pernah dimuat naik.</li>
+<li><strong>Tetapan dan status Pro.</strong> Beberapa keutamaan, serta status Vistiq Pro anda (supaya Aplikasi berfungsi di luar talian), disimpan pada peranti anda. Status Pro disimpan dalam iOS Keychain.</li>
+<li><strong>Perlindungan storan.</strong> Projek dan item yang diimport disimpan dengan iOS Data Protection, jadi ia tidak boleh dibaca semasa peranti anda dikunci. Anda boleh memadam mana-mana projek dalam Aplikasi, dan fail projek itu akan dibuang daripada peranti anda. Memadam Aplikasi akan membuang data setempatnya.</li>
+</ul>
+<p>Kami tidak mengumpul lokasi tepat, kenalan atau kandungan foto dan video anda. Kami tidak menggunakan pengecaman wajah untuk mengenal pasti orang, dan Aplikasi tidak menukar wajah.</p>
+<h2>2. Data yang dikumpul oleh pembekal perkhidmatan</h2>
+<p>Kami tidak mengendalikan pelayan yang menerima data anda. Kit pembangunan perisian (SDK) di bawah berjalan di dalam Aplikasi dan menghantar data yang diterangkan kepada pembekalnya. Setiap pembekal mengendalikan data itu di bawah dasar privasinya sendiri.</p>
+<table><thead><tr><th>Tujuan</th><th>Pembekal</th><th>Data</th><th>Bila dan cara mematikannya</th></tr></thead><tbody>
+<tr><td>Statistik penggunaan</td><td>Firebase Analytics (Google)</td><td>Peristiwa seperti skrin yang dibuka, ciri yang digunakan dan eksport yang selesai; peristiwa pembelian dan percubaan percuma (produk, harga, mata wang); model dan kelas peranti, versi iOS dan aplikasi, bahasa aplikasi; negara atau rantau yang dianggarkan daripada alamat IP; app instance ID. Tiada foto, video, mask, nama fail atau teks yang anda taip.</td><td>Dihidupkan secara lalai. Matikan "Kongsi Data Penggunaan Tanpa Nama" dalam Seting Aplikasi. Google signals dimatikan. Data disimpan selama 14 bulan.</td></tr>
+<tr><td>Laporan ranap</td><td>Firebase Crashlytics (Google)</td><td>Jejak ranap, model peranti, versi iOS dan aplikasi, Firebase installation ID</td><td>Dihidupkan secara lalai. Matikan "Kongsi Laporan Ranap" dalam Seting Aplikasi.</td></tr>
+<tr><td>Konfigurasi</td><td>Firebase Remote Config (Google)</td><td>Firebase installation ID dan maklumat asas peranti serta aplikasi yang diperlukan untuk mendapatkan nilai</td><td>Digunakan hanya untuk mengemas kini alamat web Dasar Privasi ini, Terma Penggunaan dan halaman Sokongan. Ia tidak pernah menghidupkan atau mematikan ciri.</td></tr>
+<tr><td>Pemberitahuan</td><td>Firebase Cloud Messaging (Google) dan Apple Push Notification service</td><td>Firebase installation ID, device token yang dikeluarkan oleh Apple untuk pemberitahuan, dan topik (lihat bahagian 4)</td><td>Hanya selepas pemberitahuan dibenarkan untuk Vistiq. Matikan dalam Seting iOS &gt; Pemberitahuan &gt; Vistiq.</td></tr>
+<tr><td>Pembelian</td><td>Apple (App Store) dan Qonversion</td><td>ID pengguna tanpa nama yang dijana oleh SDK Qonversion; pembelian dan status langganan anda; maklumat peranti dan aplikasi seperti model, versi iOS, bahasa dan negara; atribusi Apple Ads (sama ada Aplikasi dipasang daripada kempen Apple Search Ads); dan, jika statistik penggunaan dihidupkan, Firebase app instance ID supaya peristiwa pembelian muncul dalam statistik kami</td><td>Diperlukan untuk membuka dan memulihkan Vistiq Pro. Pembayaran dikendalikan oleh Apple; kami tidak pernah melihat butiran pembayaran anda.</td></tr>
+<tr><td>Pengiklanan (pelan Percuma sahaja)</td><td>Google AdMob dan Google User Messaging Platform</td><td>Lihat bahagian 3</td><td>Tidak digunakan jika anda mempunyai Vistiq Pro.</td></tr>
+</tbody></table>
+<p>Kami tidak menjual maklumat peribadi anda, dan kami tidak menggunakan foto, video atau kandungan anda yang lain untuk pengiklanan atau untuk melatih model AI.</p>
+<h2>3. Pengiklanan</h2>
+<ul>
+<li><strong>Iklan berganjaran sahaja.</strong> Pelan Percuma hanya menunjukkan iklan apabila anda memilih untuk menontonnya, contohnya untuk membuang tera air daripada satu eksport. Tiada iklan dalam pemidang, semasa merakam atau semasa pengenalan aplikasi.</li>
+<li><strong>Tidak pernah diperibadikan.</strong> Aplikasi meminta iklan tidak diperibadikan daripada Google di semua negara, walaupun anda bersetuju dengan iklan diperibadikan dalam mesej persetujuan. Iklan dipilih berdasarkan konteks, seperti aplikasi dan lokasi umum anda, bukan daripada profil anda.</li>
+<li><strong>Tiada kebenaran penjejakan.</strong> Aplikasi tidak pernah meminta kebenaran untuk menjejak anda merentas aplikasi dan laman web syarikat lain, dan tidak pernah mengakses Pengecam Pengiklanan (IDFA) peranti anda.</li>
+<li><strong>Data yang mungkin masih dikumpul oleh SDK iklan.</strong> Walaupun untuk iklan tidak diperibadikan, SDK Google mungkin mengumpul data yang disenaraikan oleh Google dalam pendedahan privasi SDK tersebut: pengecam peranti, anggaran lokasi daripada alamat IP, data pengiklanan (iklan yang ditunjukkan dan diketik), interaksi produk, serta data prestasi, ranap dan diagnostik. Google menggunakannya untuk menyampaikan dan mengukur iklan, mengehadkan kekerapan iklan ditunjukkan, dan mencegah penipuan serta penyalahgunaan. Alat persetujuan (User Messaging Platform) menggunakan anggaran lokasi, interaksi produk dan data prestasi untuk menunjukkan mesej yang sesuai.</li>
+<li><strong>Persetujuan di EEA, United Kingdom dan Switzerland.</strong> Sebelum sebarang iklan diminta, mesej persetujuan Google akan bertanya pilihan anda. Jika anda menolak, anda mungkin masih ditunjukkan iklan terhad yang tidak menggunakan storan setempat pada peranti anda. Anda boleh menukar pilihan pada bila-bila masa dalam Seting Aplikasi &gt; "Pilihan Privasi Iklan" (ditunjukkan di tempat yang diwajibkan).</li>
+<li><strong>Vistiq Pro.</strong> Jika anda mempunyai Vistiq Pro, Aplikasi tidak memulakan SDK pengiklanan.</li>
+</ul>
+<h2>4. Pemberitahuan</h2>
+<ul>
+<li>Aplikasi tidak pernah meminta kebenaran pemberitahuan semasa dibuka atau semasa pengenalan aplikasi. Selepas eksport pertama anda, Aplikasi mungkin menghidupkan <strong>penghantaran senyap</strong>: pemberitahuan hanya muncul dalam Pusat Pemberitahuan, tanpa bunyi atau sepanduk. iOS membolehkan anda mengekalkan atau mematikannya. Aplikasi akan meminta pemberitahuan penuh kemudian, atau apabila anda mengetik "Ingatkan Saya Sebelum Percubaan Tamat" selepas memulakan percubaan percuma.</li>
+<li>Peringatan percubaan percuma dicipta pada peranti anda dan tidak menggunakan perkhidmatan pemberitahuan kami.</li>
+<li>Setelah pemberitahuan dibenarkan, Aplikasi mendaftar dengan Apple dan Firebase Cloud Messaging menggunakan Firebase installation ID dan device token yang dikeluarkan oleh Apple. Aplikasi melanggan topik berikut, yang tidak mengandungi butiran peribadi: semua pengguna; bahasa Aplikasi; versi iOS yang disokong oleh peranti anda; Percuma atau Pro; dan "marketing" <strong>hanya</strong> jika anda menghidupkan "Berita &amp; Tawaran" dalam Seting Aplikasi (dimatikan secara lalai).</li>
+<li>Sesetengah pemberitahuan mengandungi imej. Peranti anda memuat turunnya daripada pelayan yang dinamakan dalam pemberitahuan, jadi pelayan itu dapat melihat alamat IP anda, sama seperti mana-mana permintaan web.</li>
+<li>Jika statistik penggunaan dihidupkan, Aplikasi merekodkan apabila pemberitahuan dibuka, untuk mengira berapa ramai orang yang mendapati pemberitahuan berguna.</li>
+<li>Untuk menghentikan pemberitahuan, matikan "Berita &amp; Tawaran" dalam Seting Aplikasi atau matikan pemberitahuan dalam Seting iOS &gt; Pemberitahuan &gt; Vistiq. Apabila pemberitahuan dimatikan, Aplikasi keluar daripada semua topik.</li>
+</ul>
+<h2>5. Asas undang-undang (EEA, UK, Switzerland)</h2>
+<p>Jika undang-undang perlindungan data seperti GDPR terpakai, kami bergantung pada: persetujuan anda, yang diberikan dalam mesej persetujuan Google, untuk menyimpan dan membaca maklumat pada peranti anda bagi tujuan pengiklanan; pelaksanaan kontrak untuk pembelian dan Vistiq Pro; kebenaran anda dalam iOS untuk pemberitahuan; dan kepentingan sah kami untuk memastikan Aplikasi stabil dan memahami cara ia digunakan, melalui statistik penggunaan dan laporan ranap. Anda boleh membantah penggunaan tersebut pada bila-bila masa dengan suis dalam Seting Aplikasi.</p>
+<h2>6. Tempoh penyimpanan</h2>
+<ul>
+<li>Kandungan pada peranti anda kekal sehingga anda memadamnya.</li>
+<li>Data Firebase Analytics: 14 bulan. Laporan ranap: kira-kira 90 hari, di bawah terma standard Firebase.</li>
+<li>Pendaftaran pemberitahuan: sehingga anda mematikan pemberitahuan atau memadam Aplikasi, dan kemudian bagi tempoh yang ditetapkan oleh Firebase.</li>
+<li>Rekod pembelian dan langganan: disimpan oleh Apple dan Qonversion selama yang diperlukan untuk menyediakan Vistiq Pro dan memenuhi kewajipan undang-undang.</li>
+<li>Data pengiklanan: disimpan oleh Google di bawah dasarnya sendiri.</li>
+</ul>
+<h2>7. Hak anda</h2>
+<p>Bergantung pada tempat anda tinggal (contohnya di bawah GDPR, UK GDPR, CCPA/CPRA dan undang-undang yang serupa), anda mungkin berhak untuk mengakses, membetulkan, memadam atau mengeksport data tentang anda, membantah atau menyekat pemprosesan, menarik balik persetujuan, dan membuat aduan kepada pihak berkuasa perlindungan data. Kami tidak dapat mengenal pasti anda daripada kandungan anda kerana kami tidak pernah menerimanya, dan oleh sebab tiada akaun, kami tidak menyimpan nama atau alamat e-mel yang dikaitkan dengan Aplikasi. Untuk membuat permintaan tentang statistik penggunaan atau data pembelian, e-mel kami di alamat di bawah; jika kami memerlukan pengecam daripada peranti anda untuk mencari data tersebut, kami akan memberitahu anda cara mendapatkannya. Anda juga boleh menghentikan pengumpulan pada masa hadapan pada bila-bila masa dengan suis dalam Seting Aplikasi.</p>
+<h2>8. Kanak-kanak</h2>
+<p>Aplikasi tidak ditujukan kepada kanak-kanak di bawah umur 13 tahun, dan kami tidak dengan sengaja mengumpul maklumat peribadi daripada mereka. Jika undang-undang tempatan menetapkan umur persetujuan digital yang lebih tinggi, Aplikasi tidak bertujuan untuk orang di bawah umur tersebut tanpa penglibatan ibu bapa. Jika anda percaya seorang kanak-kanak telah memberikan data, hubungi kami dan kami akan membantu membuangnya.</p>
+<h2>9. Pemindahan antarabangsa</h2>
+<p>Google, Qonversion dan Apple mungkin memproses data di negara selain negara anda, termasuk Amerika Syarikat, di bawah perlindungan mereka sendiri (seperti Standard Contractual Clauses).</p>
+<h2>10. Keselamatan</h2>
+<p>Projek pada peranti anda menggunakan iOS Data Protection, dan semua trafik rangkaian menggunakan HTTPS. Kami mungkin mengehadkan sesetengah ciri pada peranti yang kelihatan telah diubah suai, tetapi ini tidak pernah mendedahkan kandungan anda.</p>
+<h2>11. Wilayah</h2>
+<p>Aplikasi tidak ditawarkan di tanah besar China.</p>
+<h2>12. Perubahan</h2>
+<p>Jika kami menukar dasar ini, kami akan mengemas kini tarikh di atas. Bagi perubahan penting, kami juga akan memberitahu anda dalam Aplikasi sebelum ia berkuat kuasa.</p>
+<h2>13. Hubungi kami</h2>
+<p>Pengawal data: NTVTech E-mel: <a href="mailto:contact@ntvtech.com">contact@ntvtech.com</a></p>
+</div>
+</body>
+</html>
