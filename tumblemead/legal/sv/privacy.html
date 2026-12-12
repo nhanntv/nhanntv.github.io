@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integritetspolicy — Tumblemead</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #2b2338;
+      background: #ffffff;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px 18px 48px;
+      -webkit-text-size-adjust: 100%;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; line-height: 1.35; margin: 32px 0 8px; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #7248BD; word-break: break-word; }
+    .last-updated { color: #756590; font-size: 0.9rem; margin: 0 0 24px; }
+    .highlight {
+      background: #F3EAFF;
+      border-left: 4px solid #8B5CD6;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 16px 0;
+    }
+    .contact-info {
+      background: #F5EEFB;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 16px 0;
+    }
+    strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Integritetspolicy</h1>
+    <p class="last-updated">Senast uppdaterad: december 2026</p>
+
+    <p>Tumblemead (”Spelet”) är ett mysigt pusselspel där bitarna du lägger ut blir en by. Den här integritetspolicyn förklarar vilka uppgifter Spelet hanterar och inte hanterar. Tumblemead tillhandahålls av NTVTech (”vi”, ”oss” eller ”vår”).</p>
+
+    <div class="highlight">
+      <p>Tumblemead har <strong>inga konton, ingen molnsynkronisering, ingen chatt och inga sociala funktioner</strong>. Det finns inget att registrera sig för och inget du gör i Spelet delas med andra spelare. Dina framsteg, din by och ditt myntsaldo lagras på din enhet och ingen annanstans. Om du låter inställningen vara påslagen skickar Spelet <strong>anonym spelstatistik</strong> (se nedan), som du kan stänga av när som helst.</p>
+    </div>
+
+    <h2>Uppgifter vi inte samlar in</h2>
+
+    <p>Vi samlar <strong>inte</strong> in, överför eller lagrar något av följande:</p>
+
+    <ul>
+      <li><strong>Din identitet</strong> — inget namn, ingen e-postadress, inget telefonnummer, konto eller profil. Spelet ber aldrig om något av detta.</li>
+      <li><strong>Dina framsteg i spelet</strong> — klarade nivåer, stjärnor, din bys utformning, byggnader, mynt och inställningar stannar i en lokal databas på din enhet.</li>
+      <li><strong>Dina kontakter, foton, filer, mikrofon eller kamera</strong> — Spelet begär ingen av dessa behörigheter.</li>
+      <li><strong>Din exakta plats</strong> — Spelet har ingen platsbehörighet och ingen platsfunktion.</li>
+    </ul>
+
+    <p>Eftersom dessa uppgifter aldrig lämnar din enhet kan vi inte se dem, komma åt dem eller dela dem.</p>
+
+    <h2>Diagnostik</h2>
+
+    <p>Spelet använder <strong>Firebase Crashlytics</strong> från Google. Det skickar en rapport när Spelet kraschar så att vi kan hitta och åtgärda felet. En rapport innehåller det tekniska felet, stackspårningen, appversionen, enhetsmodellen, operativsystemets version och ett installations-ID för appen som skapats av Firebase. Firebase ser också din IP-adress när rapporten skickas. Dina framsteg i spelet ingår aldrig i en rapport.</p>
+
+    <h2>Spelstatistik (analys)</h2>
+
+    <p>För att förstå vilka tomter, fester och minispel spelarna gillar, var de fastnar och vilka funktioner som är värda att förbättra använder Spelet <strong>Google Analytics for Firebase</strong>. Det registrerar anonyma händelser som ”en nivå påbörjades eller klarades”, antalet stjärnor, hur lång tid det tog, om ett tips användes, resultatet av en fest eller ett minispel, en köpt dekoration, en belöningsvideo som visades till slutet, eller ett köp som genomfördes eller avbröts. Varje händelse innehåller bara spelidentifierare (till exempel nivå <code>ch03_14</code>), antal och val — aldrig ditt namn, dina kontaktuppgifter, fritext eller din bys utformning.</p>
+
+    <ul>
+      <li>Firebase kopplar dessa händelser till ett slumpmässigt <strong>appinstans-ID</strong> som skapas på din enhet och ser din IP-adress; utifrån den härleder Firebase ett ungefärligt land eller en ungefärlig region. Spelet anger <strong>inget användar-ID</strong>.</li>
+      <li>Spelet samlar <strong>inte</strong> in annonsidentifieraren (IDFA / annons-ID) för analys, ber inte om behörighet för App Tracking Transparency och stänger av alla signaler för annonsanpassning i Google Analytics. Statistiken används aldrig för att visa dig annonser.</li>
+      <li><strong>Du väljer:</strong> statistiken är påslagen som standard. Du kan när som helst stänga av den under <em>Inställningar → Integritet och data → Dela anonym spelstatistik</em>. När du stänger av den stoppas alla ytterligare händelser och appinstans-ID:t på din enhet raderas.</li>
+      <li>Google sparar analysdata i upp till 14 månader och raderar dem sedan.</li>
+    </ul>
+
+    <h2>Fjärrkonfiguration</h2>
+
+    <p>Spelet läser en liten konfigurationsfil via <strong>Firebase Remote Config</strong>. Det gör att vi kan justera spelbalansen eller annonsfrekvensen, eller stänga av en felaktig funktion, utan att ge ut en uppdatering. Detta är <strong>enbart en nedladdning</strong>: inga speldata skickas. Som vid all nedladdning ser servern själva begäran — din IP-adress och det installations-ID för appen som beskrivs ovan.</p>
+
+    <h2>Kontroll av datum och tid</h2>
+
+    <p>Vissa funktioner, till exempel den dagliga presenten och byggtimrarna, behöver en pålitlig klocka så att det inte går att hoppa över väntetiden genom att ändra enhetens klocka. När du är online gör Spelet en liten HTTPS-begäran till en av Googles slutpunkter för anslutningskontroll (<code>google.com</code> / <code>gstatic.com</code>) och läser bara datumet i svaret. Inga uppgifter om dig eller ditt spel skickas; servern ser begäran, inklusive din IP-adress. Spelet fungerar även offline.</p>
+
+    <h2>Annonser</h2>
+
+    <p>Spelet är gratis att spela och visar annonser som tillhandahålls av <strong>Google AdMob</strong>: banner- och native-annonser i menyer och listor, valfria belöningsvideor som du själv väljer att titta på i utbyte mot en belöning och ibland en helskärmsannons efter att du har klarat en nivå. Vi visar aldrig en helskärmsannons när Spelet startas, mitt i en nivå eller medan du flyttar en bit.</p>
+
+    <ul>
+      <li><strong>I Europeiska ekonomiska samarbetsområdet, Storbritannien och Schweiz</strong>, och i amerikanska delstater som kräver det, visar Spelet ett samtyckesmeddelande som skapats med Googles User Messaging Platform innan annonsdata används. Du kan spela hela Spelet oavsett vilket val du gör, och du kan när som helst ändra ditt val i Spelets inställningar.</li>
+      <li><strong>På iOS</strong> ber Spelet inte om behörighet för App Tracking Transparency och spårar dig inte i andra företags appar och på deras webbplatser. Annonser på iOS är inte personanpassade.</li>
+      <li>På Android kan AdMob använda annons-ID:t på din enhet. Du kan återställa eller begränsa det i enhetens inställningar.</li>
+      <li>Annons-SDK:er kan samla in enhets- och användningsinformation (till exempel IP-adress, enhetsmodell, interaktioner med annonser) för att leverera, begränsa och mäta annonser och för att förhindra bedrägerier.</li>
+    </ul>
+
+    <p>Du kan ta bort banner-, native- och helskärmsannonser med det valfria köpet <strong>Ta bort annonser</strong>. Belöningsvideor finns kvar så att du fortfarande kan välja att titta på en. Googles integritetsinformation om annonser finns på <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
+
+    <h2>Köp i appen</h2>
+
+    <p>Spelet erbjuder valfria köp: myntpaket, ett startpaket och Ta bort annonser. Betalningar hanteras helt av Apples App Store eller Google Play. Vi tar <strong>inte</strong> emot eller lagrar dina betalkortsuppgifter.</p>
+
+    <p>Vi använder <strong>Qonversion</strong> för att validera köp och återställa dem om du installerar om Spelet eller byter till en ny enhet. Qonversion tar emot din köpstatus tillsammans med ett anonymt installations-ID som inte innehåller något namn eller någon e-postadress. Se <a href="https://qonversion.io/privacy">https://qonversion.io/privacy</a>.</p>
+
+    <p>Mynt är en virtuell valuta i spelet. De har inget kontantvärde, kan inte växlas mot pengar och kan inte skickas till andra spelare.</p>
+
+    <h2>Notiser</h2>
+
+    <p>Om du tillåter notiser schemalägger Spelet <strong>lokala</strong> påminnelser på din enhet (till exempel när en byggnad har uppgraderats klart eller ditt myntförråd är fullt). De skapas på din enhet; ingen notistoken och inget schema skickas till oss.</p>
+
+    <h2>Lokal lagring</h2>
+
+    <p>Spelet lagrar dina framsteg, din by, dina mynt, köpstatus och inställningar (språk, ljud, utseende) i en lokal databas och i appens privata inställningar på din enhet. Inget av detta synkroniseras av oss med någon server. Om du avinstallerar Spelet tas allt detta bort, förutom det som din egen enhetssäkerhetskopia (till exempel iCloud eller Google-säkerhetskopia) kan behålla enligt dina enhetsinställningar.</p>
+
+    <h2>Barns integritet</h2>
+
+    <p>Tumblemead är klassat som lämpligt för alla från 4 år eftersom det inte innehåller något stötande. Det är <strong>inte</strong> utformat för eller riktat till barn, det är inte publicerat i en barnkategori i någon av butikerna och vi samlar inte medvetet in personuppgifter från barn under 13 år (eller den lägsta åldern i din jurisdiktion, till exempel 16 år i delar av EU).</p>
+
+    <h2>Dina rättigheter</h2>
+
+    <p>Beroende på var du bor kan du ha rättigheter enligt lagar som <strong>GDPR</strong> (Europeiska ekonomiska samarbetsområdet, Storbritannien) eller <strong>CCPA/CPRA</strong> (Kalifornien), bland annat rätten att få tillgång till, rätta eller radera dina personuppgifter samt rätten att invända mot eller avböja (opt-out) försäljning eller delning av personuppgifter.</p>
+
+    <p>I praktiken: eftersom Tumblemead inte har några konton och inte lagrar något om dig på våra servrar <strong>finns alla dina speldata på din enhet</strong>, och när du raderar Spelet raderas de. För diagnostik, annonser och köp enligt ovan kan du:</p>
+
+    <ul>
+      <li>ändra eller återkalla ditt annonssamtycke i Spelets inställningar;</li>
+      <li>stänga av anonym spelstatistik under <em>Inställningar → Integritet och data</em>;</li>
+      <li>återställa eller begränsa ditt annons-ID i enhetens inställningar;</li>
+      <li>skriva till oss på adressen nedan för att fråga vilka uppgifter vi har och be oss radera dem.</li>
+    </ul>
+
+    <p><strong>Vi säljer inte dina personuppgifter och har aldrig gjort det.</strong></p>
+
+    <h2>Internationella överföringar</h2>
+
+    <p>Google (Firebase, AdMob) och Qonversion kan behandla uppgifter i andra länder än ditt, bland annat i USA. De använder skyddsåtgärder som standardavtalsklausuler där lagen kräver det.</p>
+
+    <h2>Ändringar av denna policy</h2>
+
+    <p>Vi kan uppdatera denna integritetspolicy då och då. När vi gör väsentliga ändringar uppdaterar vi datumet vid ”Senast uppdaterad” ovan och meddelar dig, när det är lämpligt, i Spelet. Om du fortsätter att använda Spelet efter att ändringarna har trätt i kraft godkänner du den uppdaterade policyn.</p>
+
+    <h2>Kontakta oss</h2>
+
+    <div class="contact-info">
+      <p>Om du har frågor om denna integritetspolicy eller dina uppgifter kan du kontakta oss på:</p>
+      <p><strong>Tumblemead</strong><br>
+      E-post: <a href="mailto:contact@ntvtech.com">contact@ntvtech.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
